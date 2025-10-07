@@ -1,0 +1,35 @@
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+table{  
+    width: 80%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+th, td{
+    border: 2px solid;
+    padding: 8px;
+    text-align: justify;
+    width: 700px;
+    height: 10px;
+}
+p{
+    text-align: justify;
+}
+table, tr{
+    border: 2px solid;
+    width: 700px;
+    height: 10px;
+}
+form{
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 40px;
+    border: 1px solid;
+    box-sizing: border-box;
+    width: 90%;
+    max-width: 600px;
+}
+form label{
+    display: block;
+}
